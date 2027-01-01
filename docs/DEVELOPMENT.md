@@ -1,6 +1,26 @@
 # راه‌اندازی محیط توسعه
 
-در ریشه شاخه develop کار کنید. در این مرحله مستندات و ابزارهای توسعه آماده‌اند. برنامه Next.js و فایل‌های Migration هنوز ایجاد نشده‌اند.
+برای این مرحله Node.js 24 و pnpm 10.34.11 را در ریشه پروژه استفاده کنید. راه‌اندازی رابط به فایل محیطی یا حساب Supabase نیاز ندارد.
+
+```bash
+pnpm install --frozen-lockfile
+pnpm dev
+```
+
+در [محیط محلی](http://localhost:3000) مسیر پیش‌فرض به فارسی می‌رود. مسیر /en برای انگلیسی است. وضعیت چک‌لیست نمایشی فقط در حافظه صفحه می‌ماند.
+
+## بررسی تغییرات
+
+```bash
+pnpm exec playwright install chromium
+pnpm check
+```
+
+روی لینوکس تازه برای نصب کتابخانه‌های مرورگر از `pnpm exec playwright install --with-deps chromium` استفاده کنید. برای استفاده از Chromium موجود می‌توانید متغیر CHROMIUM_PATH را به مسیر اجرایی آن تنظیم کنید.
+
+دستور check به ترتیب ESLint، قالب‌بندی Prettier، تولید تایپ مسیرها و بررسی TypeScript، تست واحد، بیلد و تست مرورگر را اجرا می‌کند. برای بررسی جداگانه از pnpm lint، pnpm format:check، pnpm typecheck و pnpm test استفاده کنید. قبل از pnpm test:e2e یک بار pnpm build را اجرا کنید و پورت ۳۱۰۰ را آزاد بگذارید. هنگام بیلد سرور توسعه را متوقف کنید.
+
+Husky هنگام نصب، بررسی فایل‌های مرحله‌بندی‌شده با lint-staged را به قبل از کامیت اضافه می‌کند.
 
 ## ابزارهای اختیاری در محیط جدید
 
@@ -31,4 +51,4 @@ python3 .agents/skills/ui-ux-pro-max/scripts/search.py "pet care" --domain produ
 
 ## برنامه اجرای محلی
 
-پس از ایجاد برنامه، Next.js با pnpm dev روی میزبان اجرا می‌شود. Docker سرویس‌های Supabase محلی را اجرا می‌کند. تنظیمات خصوصی در .env.local خواهند بود. محیط‌های Staging و Production هر کدام پروژه Supabase مستقل خواهند داشت.
+Next.js با pnpm dev روی میزبان اجرا می‌شود. Docker سرویس‌های Supabase محلی را اجرا می‌کند. تنظیمات خصوصی در .env.local خواهند بود. محیط‌های Staging و Production هر کدام پروژه Supabase مستقل خواهند داشت.

@@ -1,0 +1,14 @@
+{
+  "Home": {
+    "title": "Daily pet care, one step at a time",
+    "intro": "Plan each day and share care with someone you trust when you can’t be there.",
+    "hint": "Try checking off one of Milo’s tasks. Changes to this demo won’t be saved.",
+    "demo": "Preview",
+    "today": "Milo’s day",
+    "progress": "{done, number} of {total, number} done",
+    "food": "Breakfast",
+    "water": "Refresh water",
+    "play": "Play with Milo",
+    "complete": "All done for today!"
+  }
+}
