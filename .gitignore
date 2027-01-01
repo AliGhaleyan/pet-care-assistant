@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.env*
+!.env.example
+coverage/
+playwright-report/
+test-results/
+.playwright-cli/
+graphify-out/
+supabase/.temp/
+supabase/.branches/
+__pycache__/
+*.pyc
+*.log
+.DS_Store
