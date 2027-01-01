@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@source "../app";
+@source "../features";
+@source "../components";
+@theme {
+  --color-primary: #10594f;
+  --font-sans: "Vazirmatn Variable", sans-serif;
+}
+body {
+  background: #faf9f4;
+  color: #153e38;
+  font-family: var(--font-sans);
+}
